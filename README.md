@@ -18,7 +18,7 @@ This repository is the historical working record of the development of the Arith
     │   ├── The_Parallax_Comb.pdf              # Paper 9: Fused Locks, and the Commensurability Gap of the OPN Horizon
     │   ├── Geometry_of_Collatz_Throat.pdf     # Paper 10: The Primitive Closure, Hexagonal Funnels, and Horizontal Degeneracy
     │   ├── Spectral_Geometry_Collatz.pdf      # Paper 11: Heat Kernels, Fiedler Peaks, and Frontier Artifacts
-    │   ├── The_Logical Tie.pdf                # Paper 12: Intuitionistic Topoi, the Heyting Gray Band, Logical Derivation of the Crease
+    │   ├── The_Logical_Tie.pdf                # Paper 12: Intuitionistic Topoi, the Heyting Gray Band, Logical Derivation of the Crease
     │   ├── The_Geometric_Zip_tie.pdf          # Paper 13: Hodge Obstructions, the 31/23 Chirality, and the 81/80 Friction
     │   ├── The_Zilber-Pink_Horizon.pdf        # Paper 14: Height Bounds, the Axiom of the Grease, and the Ford Circle Geometry
     │   ├── The_Farey-Collatz_Bridge.pdf       # Paper 15: Weighted Path Metrics and Hyperbolic Navigation
