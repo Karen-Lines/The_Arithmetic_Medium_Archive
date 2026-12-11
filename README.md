@@ -23,15 +23,16 @@ This repository is the historical working record of the development of the Arith
     │   ├── The_Zilber-Pink_Horizon.pdf        # Paper 14: Height Bounds, the Axiom of the Grease, and the Ford Circle Geometry
     │   ├── The_Farey-Collatz_Bridge.pdf       # Paper 15: Weighted Path Metrics and Hyperbolic Navigation
     │   ├── The_Broken_Bridge_Beal.pdf         # Paper 16: Beal’s Conjecture and the Exponential Shatter of the Farey Tessellation
-    │   ├── The_Bragg-Farey_Mapping_Primes.pdf # Paper 17: Prime Distribution and Spectral Resonance on the Hyperbolic Tessellation
-    │   ├── The_Exceptional_Mass_Gap.pdf       # Paper 18: E6(-14), the Albert Algebra, and the Resolution Threshold of the Arithmetic Vacuum
-    │   ├── Global_Regularity_the_Medium.pdf   # Paper 19: The 4-2-1 Eddy as a Dissipative Sink and the Crease as Universal Regularizer
-    │   ├── The_Information_Horizon.pdf        # Paper 20: P vs NP and the Commensurability of Oracles
-    │   ├── The_Langlands_Ladder.pdf           # Paper 21: The 2-Categorical Grease and the Grand Equivalence
-    │   ├── The_Geometric_Crease.pdf           # Paper 22: Universal Resolution Limits of the Transcendental Vacuum
-    │   ├── The_Orthagonality_of_Magnitude.pdf # Paper 23: Depth Shadows in Diophantine Equations
-    │   ├── The_Krein_Space_Escape.pdf         # Paper 24: Bypassing the Bessel Fence in the RZF via PT-Symmetry and the Kerr-Newman Umbilic Extraction
-    │   ├── Prime_Structure_Reverse_Tree.pdf.  # Paper 25: Reverse Collatz Tree: Parent Generation, the 5-Family, Twin Primes, and the Goldbach Reflection
-    │   ├── Topological_Impossibility_OPN.pdf  # Paper 26: The Topological Impossibility of the Odd Perfect Number Additive Horizons in a Multiplicative Medium
-    │   ├── Collatz_Conjecture_Microscope.pdf  # Paper 27: A Structural Microscope for Arithmetic Dynamics On Questions of Depth, Parity, and Topology
-    │   └── The_Exceptional_Error_Term.pdf     # Paper 28: The Exceptional Error Term: _E6(−14), the Krein Space, and the Optimal Bound on the Primes
+    │   ├── The_MEADium_Language.pdf           # Paper 17: A Structural Type Theory for Arithmetic Dynamics
+    │   ├── The_Bragg-Farey_Mapping_Primes.pdf # Paper 18: Prime Distribution and Spectral Resonance on the Hyperbolic Tessellation
+    │   ├── The_Exceptional_Mass_Gap.pdf       # Paper 19: E6(-14), the Albert Algebra, and the Resolution Threshold of the Arithmetic Vacuum
+    │   ├── Global_Regularity_the_Medium.pdf   # Paper 20: The 4-2-1 Eddy as a Dissipative Sink and the Crease as Universal Regularizer
+    │   ├── The_Information_Horizon.pdf        # Paper 21: P vs NP and the Commensurability of Oracles
+    │   ├── The_Langlands_Ladder.pdf           # Paper 22: The 2-Categorical Grease and the Grand Equivalence
+    │   ├── The_Geometric_Crease.pdf           # Paper 23: Universal Resolution Limits of the Transcendental Vacuum
+    │   ├── The_Orthagonality_of_Magnitude.pdf # Paper 24: Depth Shadows in Diophantine Equations
+    │   ├── The_Krein_Space_Escape.pdf         # Paper 25: Bypassing the Bessel Fence in the RZF via PT-Symmetry and the Kerr-Newman Umbilic Extraction
+    │   ├── Prime_Structure_Reverse_Tree.pdf.  # Paper 26: Reverse Collatz Tree: Parent Generation, the 5-Family, Twin Primes, and the Goldbach Reflection
+    │   ├── Topological_Impossibility_OPN.pdf  # Paper 27: The Topological Impossibility of the Odd Perfect Number Additive Horizons in a Multiplicative Medium
+    │   ├── Collatz_Conjecture_Microscope.pdf  # Paper 28: A Structural Microscope for Arithmetic Dynamics On Questions of Depth, Parity, and Topology
+    │   └── The_Exceptional_Error_Term.pdf     # Paper 29: The Exceptional Error Term: _E6(−14), the Krein Space, and the Optimal Bound on the Primes
