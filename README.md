@@ -18,7 +18,7 @@ This repository is the historical working record of the development of the Arith
     │   ├── The_Parallax_Comb.pdf             # Paper 9: Fused Locks, and the Commensurability Gap of the OPN Horizon
     │   ├── Geometry_of_Collatz_Throat.pdf    # Paper 10: The Primitive Closure, Hexagonal Funnels, and Horizontal Degeneracy
     │   ├── Spectral_Geometry_Collatz.pdf     # Paper 11: Heat Kernels, Fiedler Peaks, and Frontier Artifacts
-    │   ├── The_.pdf       # Paper 12:
+    │   ├── The_Logical Tie.pdf               # Paper 12: Intuitionistic Topoi, the Heyting Gray Band, Logical Derivation of the Crease
     │   ├── The_.pdf      # Paper 13: 
     │   ├── The_.pdf       # Paper 14: 
     │   ├── The_.pdf       # Paper 15: 
